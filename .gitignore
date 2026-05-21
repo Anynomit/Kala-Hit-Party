@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+dist
+.env*
+data/members.json
+data/members-fallback.json
+dev-server*.log
+prisma/dev.db
+prisma/dev.db-journal
